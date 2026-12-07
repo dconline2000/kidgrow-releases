@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "notes": "1.6.2 与 1.6.1 功能一致，仅提升版本号，用于确认应用内升级通道（检测、下载、SHA-256 校验、覆盖安装）在「源码私有 + 公开发布仓」结构下正常可用。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.6.2/kidgrow-1.6.2.apk",
-  "apk_sha256": "fe5164152687398975dd5de18b3fbcf8ace3c08f978350a6c4eb217a031e16f3",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.6.2"
+  "version": "1.7.0",
+  "notes": "品牌正式更名为「长高鹿」，全新低饱和薄荷/鼠尾草绿标识系统与全站配色升级，融入品牌 Slogan，保留全部本机记录并支持覆盖安装。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.7.0/kidgrow-1.7.0.apk",
+  "apk_sha256": "4a1ab2992acbb13713bb54374646812615b4720d9effc9f1272da5faeeb49add",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.7.0"
 }
