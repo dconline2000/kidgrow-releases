@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "notes": "P3 指标标准化：内置 41 项指标字典（39 项 LOINC 已核实），检查单录入自动匹配标准指标并可点选确认，健康页按标准指标聚合「指标趋势」卡；识别服务改为二选一：内置硅基流动免费 OCR（PaddleOCR-VL + 免费文本模型，每天 5 次，只需填自己的免费 Key），或自定义 OpenAI 兼容接口。数据库升 v5，覆盖安装不丢数据。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.0/kidgrow-1.9.0.apk",
-  "apk_sha256": "7826b909538cb21ded546751c3c86a21c1b33c0aed6da38ae2e0164afe4c49f2",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.0"
+  "version": "1.9.1",
+  "notes": "内置识别服务开箱即用：构建时注入共享硅基流动 Key，无需自备 Key 也能做检查单识图（每天 5 次，仍可在设置页填自己的 Key 覆盖）；指标字典、标准指标匹配与趋势、自定义接口等与 1.9.0 一致。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.1/kidgrow-1.9.1.apk",
+  "apk_sha256": "e975b89682730ad873eba5eca225c1bdfe133b40148e86a5f303abbbfa643116",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.1"
 }
