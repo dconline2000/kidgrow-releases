@@ -1,0 +1,7 @@
+{
+  "version": "1.6.1",
+  "notes": "源码仓库转为私有，发布通道独立：更新清单与安装包改由公开发布仓提供，应用内检查更新与下载照常工作，下载后校验 SHA-256。界面与功能与 1.6.0 一致。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.6.1/kidgrow-1.6.1.apk",
+  "apk_sha256": "7f7e2c276fe84bacd6ee1c5c40d2d86747f10fffee4fd731a7ef64f25d1e3afe",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.6.1"
+}
