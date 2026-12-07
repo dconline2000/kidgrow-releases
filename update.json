@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "notes": "数据层重构：全部记录统一到新的事件表，新增牙齿、生病、疫苗、体检、过敏与自定义分类（内置 10 类、自定义最多 8 个）；首页支持按分类筛选、查看详情与删除；历史上全部记录完整保留，覆盖安装不丢数据。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.8.0/kidgrow-1.8.0.apk",
-  "apk_sha256": "c5c514570551ae6d6c0ca88e8bea3f1d58881586b3461bc9c5cb9ca2b9f68e5a",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.8.0"
+  "version": "1.9.0",
+  "notes": "P3 指标标准化：内置 41 项指标字典（39 项 LOINC 已核实），检查单录入自动匹配标准指标并可点选确认，健康页按标准指标聚合「指标趋势」卡；识别服务改为二选一：内置硅基流动免费 OCR（PaddleOCR-VL + 免费文本模型，每天 5 次，只需填自己的免费 Key），或自定义 OpenAI 兼容接口。数据库升 v5，覆盖安装不丢数据。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.0/kidgrow-1.9.0.apk",
+  "apk_sha256": "7826b909538cb21ded546751c3c86a21c1b33c0aed6da38ae2e0164afe4c49f2",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.0"
 }
