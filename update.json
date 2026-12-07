@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
-  "notes": "内置识别服务开箱即用：构建时注入共享硅基流动 Key，无需自备 Key 也能做检查单识图（每天 5 次，仍可在设置页填自己的 Key 覆盖）；指标字典、标准指标匹配与趋势、自定义接口等与 1.9.0 一致。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.1/kidgrow-1.9.1.apk",
-  "apk_sha256": "e975b89682730ad873eba5eca225c1bdfe133b40148e86a5f303abbbfa643116",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.1"
+  "version": "1.9.2",
+  "notes": "修指标错配：自动匹配改为「前缀优先 + 键名长度加权」，检查单识别里的「游离三碘甲状腺原氨酸 FT3」不再错配成总三碘甲状腺原氨酸，「碱性磷酸酶」不再错配成孕酮；单字符别名（如孕酮的「P」）不再参与包含匹配；修正字典别名笔误；识别失败时改为中文友好提示（域名解析失败 / 请求超时 / 连接失败）。其余功能与 1.9.1 一致。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.2/kidgrow-1.9.2.apk",
+  "apk_sha256": "69bd6d56013a4eb94dd759af557d3af4c4680abf7b7d64eab2023f327c7000d7",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.2"
 }
