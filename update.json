@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "notes": "检查记录可编辑：已保存的检查报告可直接改指标、日期与说明，指标行原地更新不再重复；指标字典从 41 项扩到 64 项（新增钙、无机磷、镁、锌、血清铁、糖化血红蛋白、ACTH、DHEA-S、17-羟孕酮、雄烯二酮、TPOAb、TGAb、总蛋白、白蛋白、总胆红素、钾、钠、氯、PTH、P1NP、β-CTX、骨钙素、25-羟基维生素D2，均按 LOINC 核实），新增「骨代谢」分类；单位换算：录入时可把 ng/dL、µg/dL、mIU/L 等原文单位一键换算到标准单位，指标趋势把各次报告统一到同一单位并标注原文，换算不覆盖报告原文。数据库升 v6（仅重播字典）。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.10.0/kidgrow-1.10.0.apk",
-  "apk_sha256": "83702b33edf65a0a0ffeebaf58942227baedd769e6b646c8ba8315e8b98f7c24",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.10.0"
+  "version": "1.11.0",
+  "notes": "家庭组与多孩子：一套 App 记录两个孩子的成长档案。新增家庭组页面，可以给家庭起名、登记成员与「我是孩子的谁」（爸爸/妈妈/爷爷/奶奶…），首页头像胶囊点开即可切换孩子，切换后首页、曲线与健康记录一起切换；数据库升 v7，旧档案与历史记录自动归到第一个孩子，覆盖安装零丢失。新增首次启动引导：欢迎页 → 填写孩子信息 → 选择我是孩子的谁 → 可选配置识别服务，老用户升级不会被打断，设置页可「重看新手引导」。全站文案改为成长记录语境：底部「+」面板改为「今天记点什么」，各列表空状态改为「开始记录」等表达。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.11.0/kidgrow-1.11.0.apk",
+  "apk_sha256": "f27c0b17623fbdfea3c5b826ff180e60af48946abadec9a6913142533baf26a8",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.11.0"
 }
