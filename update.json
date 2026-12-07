@@ -1,7 +1,7 @@
 {
-  "version": "1.9.2",
-  "notes": "修指标错配：自动匹配改为「前缀优先 + 键名长度加权」，检查单识别里的「游离三碘甲状腺原氨酸 FT3」不再错配成总三碘甲状腺原氨酸，「碱性磷酸酶」不再错配成孕酮；单字符别名（如孕酮的「P」）不再参与包含匹配；修正字典别名笔误；识别失败时改为中文友好提示（域名解析失败 / 请求超时 / 连接失败）。其余功能与 1.9.1 一致。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.9.2/kidgrow-1.9.2.apk",
-  "apk_sha256": "69bd6d56013a4eb94dd759af557d3af4c4680abf7b7d64eab2023f327c7000d7",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.9.2"
+  "version": "1.10.0",
+  "notes": "检查记录可编辑：已保存的检查报告可直接改指标、日期与说明，指标行原地更新不再重复；指标字典从 41 项扩到 64 项（新增钙、无机磷、镁、锌、血清铁、糖化血红蛋白、ACTH、DHEA-S、17-羟孕酮、雄烯二酮、TPOAb、TGAb、总蛋白、白蛋白、总胆红素、钾、钠、氯、PTH、P1NP、β-CTX、骨钙素、25-羟基维生素D2，均按 LOINC 核实），新增「骨代谢」分类；单位换算：录入时可把 ng/dL、µg/dL、mIU/L 等原文单位一键换算到标准单位，指标趋势把各次报告统一到同一单位并标注原文，换算不覆盖报告原文。数据库升 v6（仅重播字典）。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.10.0/kidgrow-1.10.0.apk",
+  "apk_sha256": "83702b33edf65a0a0ffeebaf58942227baedd769e6b646c8ba8315e8b98f7c24",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.10.0"
 }
