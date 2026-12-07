@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
-  "notes": "家庭组与多孩子：一套 App 记录两个孩子的成长档案。新增家庭组页面，可以给家庭起名、登记成员与「我是孩子的谁」（爸爸/妈妈/爷爷/奶奶…），首页头像胶囊点开即可切换孩子，切换后首页、曲线与健康记录一起切换；数据库升 v7，旧档案与历史记录自动归到第一个孩子，覆盖安装零丢失。新增首次启动引导：欢迎页 → 填写孩子信息 → 选择我是孩子的谁 → 可选配置识别服务，老用户升级不会被打断，设置页可「重看新手引导」。全站文案改为成长记录语境：底部「+」面板改为「今天记点什么」，各列表空状态改为「开始记录」等表达。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.11.0/kidgrow-1.11.0.apk",
-  "apk_sha256": "f27c0b17623fbdfea3c5b826ff180e60af48946abadec9a6913142533baf26a8",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.11.0"
+  "version": "1.12.0",
+  "notes": "每个人都记得住、每个孩子都不串档。家庭组成员现在可以选头像（内置 8 款卡通头像，成员列表、首页顶部、我的空间与新手引导都会显示）。生长曲线补上了 0~6 岁国家标准 WS/T 423—2022，与原来的 7~18 岁标准拼成 0~18 岁完整参考带，7 岁以下也按 P3/P97 给结论；参考带按每个孩子自己的性别和年龄取，不是一个孩子一条线。数据隔离也收紧了：切换孩子后所有成长、检查、用药、运动、牙齿记录只显示这个孩子的，升级时会把以前没有归属的历史记录自动认领给第一个孩子，覆盖安装不丢数据。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.12.0/kidgrow-1.12.0.apk",
+  "apk_sha256": "95242375690c0478cee73b592f6b4fa7ab1d8f06950791c3b3d43aa252159e30",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.12.0"
 }
