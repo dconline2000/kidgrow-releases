@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "notes": "品牌正式更名为「长高鹿」，全新低饱和薄荷/鼠尾草绿标识系统与全站配色升级，融入品牌 Slogan，保留全部本机记录并支持覆盖安装。",
-  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.7.0/kidgrow-1.7.0.apk",
-  "apk_sha256": "4a1ab2992acbb13713bb54374646812615b4720d9effc9f1272da5faeeb49add",
-  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.7.0"
+  "version": "1.8.0",
+  "notes": "数据层重构：全部记录统一到新的事件表，新增牙齿、生病、疫苗、体检、过敏与自定义分类（内置 10 类、自定义最多 8 个）；首页支持按分类筛选、查看详情与删除；历史上全部记录完整保留，覆盖安装不丢数据。",
+  "apk_url": "https://github.com/dconline2000/kidgrow-releases/releases/download/v1.8.0/kidgrow-1.8.0.apk",
+  "apk_sha256": "c5c514570551ae6d6c0ca88e8bea3f1d58881586b3461bc9c5cb9ca2b9f68e5a",
+  "release_url": "https://github.com/dconline2000/kidgrow-releases/releases/tag/v1.8.0"
 }
